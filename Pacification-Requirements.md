@@ -9,7 +9,7 @@ Similarly, all bosses can only be pacified once. You cannot naturally have two o
 # Bosses
 ## Prehardmode
 ### Vanilla
-**King Slime**: 2 minute, must not be moving. (Movement requirement is mostly for it to look good.)
+**King Slime**: 2 minute, the boss must not be moving. (Movement requirement is mostly for it to look good.)
 
 **Eye of Cthulhu**: 1.5 minutes, not in second phase.
 
