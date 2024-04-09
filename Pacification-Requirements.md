@@ -28,8 +28,7 @@ After dipping him in water 5 times, he'll relax, and be pacified.
 Before you fight him, collect some Rotten Flesh. Get a lot of it - at or over 30.
 
 With this, you can craft Worm Morsels; small, gross little treats for the Eater to...eat.
-
-To feed it, throw the morsels at it. Just at any part of it's body. 30 of them will satisfy him, though note - it'll spit out additional Devourers as it eats!
+To feed it, throw the morsels at it. Just at any part of it's body. 30 of them will satisfy it, though note - it'll spit out additional Devourers as it eats!
 
 Oh, and if you directly feed it's head, it's twice as effective. It'll only need 15 morsels if you feed its head directly.
 
