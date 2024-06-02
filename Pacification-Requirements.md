@@ -40,7 +40,7 @@ Oh, and if you directly feed it's head, it's twice as effective. It'll only need
 
 **Skeletron**: 1 minute, must be night (unless in a dontdigup world, in which case any time is valid).
 
-**Wall of Flesh**: 3 minutes.
+**Wall of Flesh**: 3 minutes. Note he can only be pacified once, in prehardmode.
 
 ## Hardmode
 
