@@ -32,15 +32,41 @@ To feed it, throw the morsels at it. Just at any part of it's body. 30 of them w
 
 Oh, and if you directly feed it's head, it's twice as effective. It'll only need 15 morsels if you feed its head directly.
 
-**Brain of Cthulhu**: 2 minutes.
+**Brain of Cthulhu**: When spawned, the Brain will spawn a ton of fleshy spikes along all walls. 
 
-**Deerclops**: 2 minutes.
+Creepers will grab these spikes, and if they touch the Brain, slowly put it to sleep.
 
-**Queen Bee**: 1.5 minutes.
+These spikes also do a lot of damage, so be careful!
 
-**Skeletron**: 1 minute, must be night (unless in a dontdigup world, in which case any time is valid).
+**Deerclops**: There's one thing Deerclops loves - breaking things!
 
-**Wall of Flesh**: 3 minutes. Note he can only be pacified once, in prehardmode.
+Putting hay, [wo]mannequins and target dummies in her way will make her break through them.
+
+She loves to break [wo]mannequins much more than hay.
+
+Putting enough of these in front of her will eventually calm her down.
+
+**Queen Bee**: Queen Bee has dreamed of a specific home ever since she was a larvae.
+
+Naturally spawned Larvae will have various items on top of it. These items are all required items to place in her new home, so obtain them, make a nice looking home with all of them in there, and double-check that it's a valid house.
+
+Then, break open the larva, and walk into the house. At this point, the Queen will take a moment to see if you've done everything right, and if you did - congrats!
+
+Otherwise, you'll have to try again with a different Queen.
+
+**Skeletron**: Skeletron will spawn various lanterns near his spawn location.
+
+You have to light these lanterns in order, which may be difficult as they are sometimes a way up above the ground.
+
+Once that is done, his curse is lifted, and you have a large bony friend.
+
+**Wall of Flesh**: Talk to the guide at any point after beating the evil boss.
+
+He'll talk to you offering help and give you a Guide's Locket.
+
+This can be used to summon a more difficult version of the Wall of Flesh, which spawns additional leech enemies.
+
+Transparent varieties of these enemies will be differently colored, and should be touched in order to return them to the Wall and pacify it slowly. These leeches, transparent or not, explode after a few seconds.
 
 ## Hardmode
 
@@ -79,3 +105,7 @@ Spawn him normally, but wait for him to spawn his Sharknados.
 Now, the sharknados will occasionally have Truffle Leeches spinning around them. These leeches will latch on to you, inflicting both bleeding and poisoned for the duration of their time sucking your blood.
 
 However, with a bit of skill, you can catch these leeches. 20 of them craft The True Truffle Treat, widely known to be a Fishron's delicacy of choice. Throw this out while fighting Fishron and he'll immediately aim for it. Eating the True Truffle Treat will pacify him instantly.
+
+Empress of Light: 2 minutes.
+
+Lunatic Cultist: 2 minutes.
