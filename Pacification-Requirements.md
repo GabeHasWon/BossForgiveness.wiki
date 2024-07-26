@@ -72,11 +72,13 @@ Transparent varieties of these enemies will be differently colored, and should b
 
 **Queen Slime**: 2 minutes, in first phase.
 
-**Destroyer**: 2 minutes.
+**Destroyer**, **The Twins**, and **Skeletron Prime**: A couple of steps.
 
-**The Twins**: 1 minute for both Twins, in first phase. If one twin is hit, both of their timers are reset.
+First, craft at least 12 Cobalt or Palladium Orbs, a new item that functions similar to a grenade.
 
-**Skeletron Prime**: 2 minutes, must be at night.
+Then, spawn the boss. Throwing these Orbs at the boss will shock it, making it gain some random amount of speed and damage, with a short cooldown.
+
+Repeat 12 times or more and the boss will eventually short-circuit and be pacified.
 
 **Plantera**: 2 minutes, in first phase. Note, she can only be housed underground.
 
@@ -106,6 +108,10 @@ Now, the sharknados will occasionally have Truffle Leeches spinning around them.
 
 However, with a bit of skill, you can catch these leeches. 20 of them craft The True Truffle Treat, widely known to be a Fishron's delicacy of choice. Throw this out while fighting Fishron and he'll immediately aim for it. Eating the True Truffle Treat will pacify him instantly.
 
-Empress of Light: 2 minutes.
+**Empress of Light**: 2 minutes.
 
-Lunatic Cultist: 2 minutes.
+**Lunatic Cultist**: 2 minutes.
+
+# Enemies
+
+**Pinky**: Give it a Lesser or normal Healing Potion, or any food item.
