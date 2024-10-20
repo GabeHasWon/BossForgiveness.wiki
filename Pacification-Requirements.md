@@ -85,8 +85,11 @@ Repeat 12 times or more and the boss will eventually short-circuit and be pacifi
 Every few seconds during her fight, she'll spit out a small flower bulb, which, upon landing, does one of four things.
 
 White Flower / Lily - Spits out small petal projectiles, aiming at Plantera.
+
 Red Flower / Rose - Creates an aura of attraction, drawing the player closer.
+
 Blue Flower / Poppy - Fades quickly.
+
 Blue Flower / Black Poppy - Fades to black, then explodes.
 
 All of these flowers, when touched, "heal" some part of Plantera. Eventually, she'll be pacified.
