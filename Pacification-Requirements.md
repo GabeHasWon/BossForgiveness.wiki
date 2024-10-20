@@ -80,7 +80,16 @@ Then, spawn the boss. Throwing these Orbs at the boss will shock it, making it g
 
 Repeat 12 times or more and the boss will eventually short-circuit and be pacified.
 
-**Plantera**: 2 minutes, in first phase. Note, she can only be housed underground.
+**Plantera**:
+
+Every few seconds during her fight, she'll spit out a small flower bulb, which, upon landing, does one of four things.
+
+White Flower / Lily - Spits out small petal projectiles, aiming at Plantera.
+Red Flower / Rose - Creates an aura of attraction, drawing the player closer.
+Blue Flower / Poppy - Fades quickly.
+Blue Flower / Black Poppy - Fades to black, then explodes.
+
+All of these flowers, when touched, "heal" some part of Plantera. Eventually, she'll be pacified.
 
 **Golem**:
 
