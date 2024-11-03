@@ -106,9 +106,9 @@ So, what you have to do is:
 
 Hit Golem's head 5 times, immediately detaching it from the body. Then, hit it 5 more times, at which point it will break, powering down uselessly.
 
-Golem's body must then be hit **20 times** before it completely malfunctions, exploding and beating the boss. Killing the boss normally in this state will destroy the head as well. Just note that Golem's body is SIGNIFICANTLY faster and will be very difficult to deal with.
+BEFORE beating Golem, use an additional Lihzahrd Power Cell on Golem's head to restart it, pacifying it. The body will continue to aggro.
 
-Finally, after beating Golem, use an additional Lihzahrd Power Cell on Golem's head to restart it, pacifying it.
+At this point, Golem's body must be hit **20 times** before it completely malfunctions, exploding and beating the boss. Killing the boss normally in this state after pacifying the head is also an option, though much slower. Just note that Golem's body gets SIGNIFICANTLY faster and will be very difficult to deal with.
 
 **Duke Fishron**:
 
