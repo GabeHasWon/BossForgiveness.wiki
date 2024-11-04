@@ -127,3 +127,5 @@ However, with a bit of skill, you can catch these leeches. 20 of them craft The 
 # Enemies
 
 **Pinky**: Give it a Lesser or normal Healing Potion, or any food item.
+
+**Nymph**: Throw Purification powder on her.
