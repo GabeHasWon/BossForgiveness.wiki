@@ -120,7 +120,13 @@ Now, the sharknados will occasionally have Truffle Leeches spinning around them.
 
 However, with a bit of skill, you can catch these leeches. 20 of them craft The True Truffle Treat, widely known to be a Fishron's delicacy of choice. Throw this out while fighting Fishron and he'll immediately aim for it. Eating the True Truffle Treat will pacify him instantly.
 
-**Empress of Light**: 2 minutes.
+**Empress of Light**:
+
+Before summoning her, craft a Prism Lens. This lens can be used to siphon her light, slowly depleting her strength.
+
+After summoning her, hold the Prism Lens and you will see the light leave her. That light will modify your movement, however, making it much harder to dodge. 
+
+After harnessing enough of her light, she will let you live. For now.
 
 **Lunatic Cultist**: 2 minutes.
 
@@ -129,3 +135,13 @@ However, with a bit of skill, you can catch these leeches. 20 of them craft The 
 **Pinky**: Give it a Lesser or normal Healing Potion, or any food item.
 
 **Nymph**: Throw Purification powder on her.
+
+**Tim**: 
+
+He will spawn with three runes around him.
+
+They are tethered to him; the tethers will do damage and hurt you.
+
+Touching a rune will disrupt it; do this for every rune and he'll be pacified.
+
+**Skeleton Miner**: Give them a Gold or Platinum Bar.
