@@ -4,7 +4,7 @@ Each boss has a specific requirement for pacification. All of these so far inclu
 
 **Big Boss**: 1 minute, don't kill his friends.
 
-Similarly, all bosses can only be pacified once. You cannot naturally have two of the same pacified boss in your world.
+Similarly, most bosses can only be pacified once.
 
 # Bosses
 ## Prehardmode
@@ -128,7 +128,13 @@ After summoning her, hold the Prism Lens and you will see the light leave her. T
 
 After harnessing enough of her light, she will let you live. For now.
 
-**Lunatic Cultist**: 2 minutes.
+**Lunatic Cultist**:
+
+Fight him normally. After a while, he'll spawn a summoning circle with a few clones - ignore them, and move to the center of the circle.
+
+After a short delay, the circle will be interrupted, and he will become enraged. A completely different fight begins here.
+
+The pacification occurs when you are close enough to him; the closer, the faster.
 
 # Enemies
 
@@ -145,3 +151,5 @@ They are tethered to him; the tethers will do damage and hurt you.
 Touching a rune will disrupt it; do this for every rune and he'll be pacified.
 
 **Skeleton Miner**: Give them a Gold or Platinum Bar.
+
+**Surface, Gold or Shadow Mimic**: Place a Chest Mimic next to them, open and close the Chest Mimic repeatedly. Do not alert them by moving too quickly.
