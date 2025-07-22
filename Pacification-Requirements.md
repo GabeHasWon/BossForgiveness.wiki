@@ -153,3 +153,5 @@ Touching a rune will disrupt it; do this for every rune and he'll be pacified.
 **Skeleton Miner**: Give them a Gold or Platinum Bar.
 
 **Surface, Gold or Shadow Mimic**: Place a Chest Mimic next to them, open and close the Chest Mimic repeatedly. Do not alert them by moving too quickly.
+
+**Rainbow Slime**: Stand close to the Slime for some time, and the Slime will begin a short dance. You must stay near the slime for a while, following in its dance - otherwise it'll get angry. If you dance long enough, it'll be pacified.
